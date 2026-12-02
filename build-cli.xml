@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="ConcursoProgramacion-CLI" default="verify" basedir=".">
+    <property name="cli.nombre" value="concurso-programacion.jar"/>
+
+    <target name="-jar">
+        <delete dir="build/cli"/>
+        <ant antfile="build.xml" target="compile" inheritall="false">
+            <property name="build.dir" location="build/cli"/>
+        </ant>
+        <jar destfile="build/cli/${cli.nombre}" basedir="build/cli/classes" includes="**/*.class">
+            <manifest>
+                <attribute name="Main-Class" value="concursoprogramacion.cli.Concurso"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="verify" depends="-jar" description="Prueba y distribuye el JAR con su suma SHA-256">
+        <mkdir dir="build/cli/pruebas"/>
+        <javac srcdir="pruebas" destdir="build/cli/pruebas" encoding="UTF-8"
+               release="21" includeantruntime="false"/>
+        <java classname="ConcursoPruebas" classpath="build/cli/pruebas"
+              fork="true" failonerror="true" timeout="60000">
+            <arg file="build/cli/${cli.nombre}"/>
+        </java>
+        <checksum file="build/cli/${cli.nombre}" algorithm="SHA-256" fileext=".sha256"
+                  format="MD5SUM" forceoverwrite="true"/>
+        <copy todir="dist" overwrite="true">
+            <fileset dir="build/cli" includes="${cli.nombre},${cli.nombre}.sha256"/>
+        </copy>
+    </target>
+</project>
