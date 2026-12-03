@@ -24,6 +24,6 @@ Para compilar y probar desde el repositorio, ejecuta `ant -f build-cli.xml verif
 
 <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
 
-© 2026 **James Rios** · Desarrollo del Concurso de Programación 2025.I.
+© 2026 **James Rios** · Desarrollo del Concurso de Programación 2025.I - Laboratorio.
 
 Programador en desarrollo · [@James20i789 en GitHub](https://github.com/James20i789) · [Instagram](https://www.instagram.com/jamechouu.rs__/) · [Facebook](https://web.facebook.com/james.alfredo.3979489/)
