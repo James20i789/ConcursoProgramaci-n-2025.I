@@ -20,10 +20,20 @@ Usa un punto para los decimales de `venta`. Ejecuta el JAR con `--help` para ver
 
 Para compilar y probar desde el repositorio, ejecuta `ant -f build-cli.xml verify` con JDK 21 y Apache Ant. El JAR y su suma SHA-256 se generan en `dist/`.
 
-## Hecho por
+## AUTOR DEL REPOSITORIO
 
-<a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code> JamesRios</code></strong><br>
+     Programador en formación <strong> | Desarrollo del Concurso de Programación 2025.I - Laboratorio. </strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
 
-© 2026 **James Rios** · Desarrollo del Concurso de Programación 2025.I - Laboratorio.
-
-Programador en desarrollo · [@James20i789 en GitHub](https://github.com/James20i789) · [Instagram](https://www.instagram.com/jamechouu.rs__/) · [Facebook](https://web.facebook.com/james.alfredo.3979489/)
+<sub>© 2026 James Rios</sub>
