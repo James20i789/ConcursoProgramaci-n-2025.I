@@ -37,3 +37,11 @@ Para compilar y probar desde el repositorio, ejecuta `ant -f build-cli.xml verif
 </table>
 
 <sub>© 2026 James Rios</sub>
+
+---
+
+<div align="center">
+
+⭐ Si este proyecto te resulta útil, no olvides dejar una estrella en el repositorio.
+
+</div>
